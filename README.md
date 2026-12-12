@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/jawahar2007001-commits/LeetCode-Solutions/tree/master/0013-roman-to-integer) |
 | [0202-happy-number](https://github.com/jawahar2007001-commits/LeetCode-Solutions/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/jawahar2007001-commits/LeetCode-Solutions/tree/master/0231-power-of-two) |
+| [0326-power-of-three](https://github.com/jawahar2007001-commits/LeetCode-Solutions/tree/master/0326-power-of-three) |
 | [0415-add-strings](https://github.com/jawahar2007001-commits/LeetCode-Solutions/tree/master/0415-add-strings) |
 ## Bit Manipulation
 |  |
@@ -18,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/jawahar2007001-commits/LeetCode-Solutions/tree/master/0231-power-of-two) |
+| [0326-power-of-three](https://github.com/jawahar2007001-commits/LeetCode-Solutions/tree/master/0326-power-of-three) |
 ## Hash Table
 |  |
 | ------- |
