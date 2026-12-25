@@ -12,11 +12,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0263-ugly-number](https://github.com/jawahar2007001-commits/LeetCode-Solutions/tree/master/0263-ugly-number) |
 | [0326-power-of-three](https://github.com/jawahar2007001-commits/LeetCode-Solutions/tree/master/0326-power-of-three) |
 | [0415-add-strings](https://github.com/jawahar2007001-commits/LeetCode-Solutions/tree/master/0415-add-strings) |
+| [0672-bulb-switcher-ii](https://github.com/jawahar2007001-commits/LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0136-single-number](https://github.com/jawahar2007001-commits/LeetCode-Solutions/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/jawahar2007001-commits/LeetCode-Solutions/tree/master/0231-power-of-two) |
+| [0672-bulb-switcher-ii](https://github.com/jawahar2007001-commits/LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
 ## Recursion
 |  |
 | ------- |
@@ -105,4 +107,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/jawahar2007001-commits/LeetCode-Solutions/tree/master/0258-add-digits) |
+## Depth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/jawahar2007001-commits/LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/jawahar2007001-commits/LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
