@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0326-power-of-three](https://github.com/jawahar2007001-commits/LeetCode-Solutions/tree/master/0326-power-of-three) |
 | [0415-add-strings](https://github.com/jawahar2007001-commits/LeetCode-Solutions/tree/master/0415-add-strings) |
 | [0672-bulb-switcher-ii](https://github.com/jawahar2007001-commits/LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
+| [3894-traffic-signal-color](https://github.com/jawahar2007001-commits/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/jawahar2007001-commits/LeetCode-Solutions/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/jawahar2007001-commits/LeetCode-Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0415-add-strings](https://github.com/jawahar2007001-commits/LeetCode-Solutions/tree/master/0415-add-strings) |
+| [3894-traffic-signal-color](https://github.com/jawahar2007001-commits/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
@@ -82,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0258-add-digits](https://github.com/jawahar2007001-commits/LeetCode-Solutions/tree/master/0258-add-digits) |
 | [0415-add-strings](https://github.com/jawahar2007001-commits/LeetCode-Solutions/tree/master/0415-add-strings) |
+| [3894-traffic-signal-color](https://github.com/jawahar2007001-commits/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Sorting
 |  |
 | ------- |
